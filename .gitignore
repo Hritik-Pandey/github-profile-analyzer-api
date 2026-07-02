@@ -1,0 +1,11 @@
+node_modules/
+jspm_packages/
+.env
+.env.production
+.env.local
+logs
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
